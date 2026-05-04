@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>TruthLens</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="scanline"></div>
+  <div class="container">
+
+    <div class="header">
+      <div class="logo">
+        <div class="logo-icon">
+          <span class="eye">👁</span>
+          <div class="ping"></div>
+        </div>
+        <div class="logo-text">
+          <h1>TRUTH<span>LENS</span></h1>
+          <p class="tagline">Real-Time News Verifier</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="status-bar">
+      <span class="dot"></span>
+      <span id="statusText">Ready to scan</span>
+    </div>
+
+    <button id="checkBtn">
+      <span class="btn-text">SCAN ARTICLE</span>
+      <span class="btn-icon">⟶</span>
+    </button>
+
+    <div id="resultBox" class="result-box hidden">
+
+      <div class="verdict-row">
+        <div class="verdict" id="verdict">—</div>
+        <div class="risk-badge" id="riskBadge">—</div>
+      </div>
+
+      <div class="trust-section">
+        <div class="trust-label">
+          <span>TRUST SCORE</span>
+          <span id="scoreNum">0%</span>
+        </div>
+        <div class="trust-bar-bg">
+          <div class="trust-bar" id="trustBar"></div>
+        </div>
+      </div>
+
+      <div class="reasons-section">
+        <div class="reasons-title">⚑ SIGNALS DETECTED</div>
+        <ul id="reasonsList"></ul>
+      </div>
+
+    </div>
+
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

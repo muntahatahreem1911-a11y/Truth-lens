@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "TruthLens - Fake News Detector",
+  "version": "1.0",
+  "description": "Detect fake news in real-time",
+  "permissions": ["activeTab", "scripting", "tabs"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
